@@ -1,0 +1,22 @@
+source/diagnostic/BbhmDiagCommon/bbhm_common_internal_api.c
+  h_9b9358c5248cc5 189-190,192,196,198
+source/diagnostic/BbhmDiagDownload/bbhm_download_action.c
+  h_9b9358c5248cc5 105-116,436,654-655,657,659,682-683,729,887,894,982,984
+source/diagnostic/BbhmDiagUpload/bbhm_upload_action.c
+  h_9b9358c5248cc5 115-126,616,789-791,793,795-796,957,1121,1128,1247,1249
+source/dmltad/cosa_apis_busutil.c
+  h_9b9358c5248cc5 328-329
+source/dmltad/cosa_wanconnectivity_operations.c
+  h_9b9358c5248cc5 1726-1727,1732-1738,1752-1757,1778-1783,1788,1792
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "57ead708f487553f94af25dc0e6d22c91f100b4e",
+  "prompts": {},
+  "humans": {
+    "h_9b9358c5248cc5": {
+      "author": "kaluvalapalli.satish <kaluvalapalli.satish@telekom-digital.com>"
+    }
+  }
+}
