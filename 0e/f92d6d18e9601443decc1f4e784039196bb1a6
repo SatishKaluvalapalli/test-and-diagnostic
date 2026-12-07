@@ -1,0 +1,24 @@
+source/dmltad/cosa_ip_dml.c
+  s_1c72b5376e1625::t_1545a00d6b49ed 147-151
+  s_1c72b5376e1625::t_2a87268f5d3303 8983-9001
+  s_1c72b5376e1625::t_11b1664a076cc9 9270-9297
+  s_1c72b5376e1625::t_f51f2b1c9df9bd 8980-8982
+  s_1c72b5376e1625::t_7cb51c1c5d76b3 9002-9004,9267-9269
+  s_1c72b5376e1625::t_c7e4fd2ad161bb 9298-9300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0ef92d6d18e9601443decc1f4e784039196bb1a6",
+  "prompts": {},
+  "sessions": {
+    "s_1c72b5376e1625": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "08ee74e7-2377-4a64-af26-7d86737bc086",
+        "model": "auto-smart"
+      },
+      "human_author": "kaluvalapalli.satish <kaluvalapalli.satish@telekom-digital.com>"
+    }
+  }
+}
