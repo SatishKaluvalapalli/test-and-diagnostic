@@ -1,0 +1,19 @@
+source/test/CcspTandD_Dml_Test/CcspTandD_Dml_Mock.cpp
+  s_1c72b5376e1625::t_43b4ffdc156d1b 21-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a2685b85f385cf6f22afec7aff9aee6efc6987c4",
+  "prompts": {},
+  "sessions": {
+    "s_1c72b5376e1625": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "08ee74e7-2377-4a64-af26-7d86737bc086",
+        "model": "auto-smart"
+      },
+      "human_author": "kaluvalapalli.satish <kaluvalapalli.satish@telekom-digital.com>"
+    }
+  }
+}
